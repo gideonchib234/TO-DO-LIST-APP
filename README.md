@@ -1,2 +1,2 @@
 # TO-DO-LIST-APP
-This iis a a to do list app that dwecribes a proper CCRUD application which creates a task read and delete tasks 
+The To-Do List App is a responsive frontend web application that helps users organize, manage, and track their daily tasks efficiently. Users can add, edit, delete, and mark tasks as completed through a clean and intuitive interface. Built with HTML5, CSS3, and JavaScript, the application demonstrates responsive design, DOM manipulation, event handling, and local storage to provide a smooth and engaging user experience.
