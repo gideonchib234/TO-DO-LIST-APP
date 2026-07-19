@@ -1,0 +1,104 @@
+:root{
+  --bg-1: #f6f9ff;
+  --bg-2: #eef6ff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --danger: #ef4444;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--bg-1),var(--bg-2));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+h1{
+  text-align:center;
+  color:var(--primary);
+  margin:0 0 18px 0;
+  font-size:2rem;
+  letter-spacing:0.2px;
+}
+
+.task-form{
+  width:100%;
+  max-width:720px;
+  background:var(--card);
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 6px 18px rgba(37,99,235,0.08);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.task-form > input[type="text"]{
+  width:100%;
+  padding:12px 14px;
+  border-radius:8px;
+  border:1px solid #e6e9f0;
+  font-size:1rem;
+  outline:none;
+  transition:box-shadow .15s, border-color .15s;
+}
+
+.task-form > input[type="text"]:focus{
+  border-color:rgba(37,99,235,0.6);
+  box-shadow:0 4px 12px rgba(37,99,235,0.08);
+}
+
+.task-form > button{
+  align-self:flex-end;
+  padding:10px 16px;
+  background:var(--primary);
+  color: white;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  transition:transform .08s ease, box-shadow .08s;
+}
+
+.task-form > button:hover{transform:translateY(-1px)}
+
+.task-list{
+  list-style:none;
+  padding:0;
+  margin:8px 0 0 0;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.task-list li{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:12px 14px;
+  border-radius:8px;
+  background:linear-gradient(180deg,#fff,#fbfdff);
+  border:1px solid #eef2ff;
+  color: black;
+}
+
+.task-list li .fa-solid{margin-left:8px; cursor:pointer}
+.task-list li .fa-square-check{color:var(--primary)}
+.task-list li .fa-trash{color:var(--danger)}
+
+@media (max-width:520px){
+  body{padding:18px}
+  h1{font-size:1.5rem}
+  .task-form{padding:14px}
+  .task-form > button{width:100%}
+}
+
+/* small utilities */
+.muted{color:var(--muted); font-size:0.95rem}
