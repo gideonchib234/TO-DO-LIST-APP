@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
@@ -14,8 +14,20 @@
         <button type="submit">Add Task</button>
 
         <ul class="task-list">
-            <li class="checked">Buy milk <i class="fa-solid fa-square-check"></i><i class="fa-solid fa-trash"></i></li>
-            <li class="checked">Call David <i class="fa-solid fa-square-check"></i><i class="fa-solid fa-trash"></i></li>
+            <li class="checked">
+                <span class="task-text">Buy milk</span>
+                <div class="task-actions">
+                    <button type="button" class="icon-btn complete-btn" aria-label="Mark complete"><i class="fa-solid fa-square-check"></i></button>
+                    <button type="button" class="icon-btn delete-btn" aria-label="Delete task"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
+            <li class="checked">
+                <span class="task-text">Call David</span>
+                <div class="task-actions">
+                    <button type="button" class="icon-btn complete-btn" aria-label="Mark complete"><i class="fa-solid fa-square-check"></i></button>
+                    <button type="button" class="icon-btn delete-btn" aria-label="Delete task"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </li>
         </ul>
 
     </form>

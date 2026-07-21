@@ -89,9 +89,22 @@ h1{
   color: black;
 }
 
-.task-list li .fa-solid{margin-left:8px; cursor:pointer}
-.task-list li .fa-square-check{color:var(--primary)}
-.task-list li .fa-trash{color:var(--danger)}
+.task-text{flex:1}
+.task-actions{display:flex; align-items:center; gap:8px}
+.icon-btn{
+  border:none;
+  background:transparent;
+  cursor:pointer;
+  font-size:1rem;
+  padding:4px;
+  border-radius:6px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+.complete-btn{color:var(--primary)}
+.delete-btn{color:var(--danger)}
+.icon-btn:hover{background:rgba(37,99,235,0.08)}
 
 @media (max-width:520px){
   body{padding:18px}
