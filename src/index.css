@@ -90,6 +90,10 @@ h1{
 }
 
 .task-text{flex:1}
+.task-list li.completed .task-text{
+  text-decoration:line-through;
+  color:var(--muted);
+}
 .task-actions{display:flex; align-items:center; gap:8px}
 .icon-btn{
   border:none;
